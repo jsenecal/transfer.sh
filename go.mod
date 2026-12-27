@@ -1,6 +1,6 @@
 module github.com/dutchcoders/transfer.sh
 
-go 1.22.0
+go 1.26
 
 require (
 	github.com/Aetherinox/go-virustotal v0.0.0-20250520093927-8c526def614c
@@ -26,6 +26,7 @@ require (
 	github.com/tg123/go-htpasswd v1.2.1
 	github.com/tomasen/realip v0.0.0-20180522021738-f0c99a92ddce
 	github.com/urfave/cli/v2 v2.27.7
+	github.com/urfave/cli/v3 v3.17.1
 	golang.org/x/crypto v0.33.0
 	golang.org/x/net v0.26.0
 	golang.org/x/oauth2 v0.17.0
